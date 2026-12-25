@@ -1,9 +1,9 @@
 {
- "bau": 9,
- "name": "Fassung 9",
+ "bau": 10,
+ "name": "Fassung 10",
  "engine": "4.5.1",
- "datei": "spiel-9.pck",
- "bytes": 15019412,
- "sha256": "f5464cd93057584fae2f488aa1bf9b600e90ffde5666c5637d9c5f3547807eee",
- "neu": "Zweite Feuerwache, Geldsystem, Stadtwerke, Verkehrsregeln und Blitzer, Einsätze auf der Autobahn, größere Hauptwache mit Rüstwagen, dein Haus am anderen Ende der Stadt."
+ "datei": "spiel-10.pck",
+ "bytes": 15059040,
+ "sha256": "f3d624045cc24433be744e539bd73d676c627be0966bd2d8d45779de33761136",
+ "neu": "Leitstelle als Raum in Feuerwache 1 mit zwei Disponenten, Alarmmonitor in der Halle, schönere Fahrzeuge und Räume, deutlich weniger Rechenaufwand, kein Löschen mehr durch Wände."
 }
