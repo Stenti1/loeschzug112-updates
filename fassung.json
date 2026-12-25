@@ -1,9 +1,9 @@
 {
- "bau": 8,
- "name": "Fassung 8",
+ "bau": 9,
+ "name": "Fassung 9",
  "engine": "4.5.1",
- "datei": "spiel-8.pck",
- "bytes": 14940248,
- "sha256": "6de7a41750f66925d742f37f7d82e9a346d7460d32c7c04d9786a46c7f9033b5",
- "neu": "Vollsperrung mit Gehwegen und Räumung, Verkehr umleiten, LED-Anzeigen, Ampeln steuern, Funkstatus 0 bis 9, dein eigenes Haus, Polizeiwache und fester Platz für das NEF. Änderungsliste im Hauptmenü."
+ "datei": "spiel-9.pck",
+ "bytes": 15019412,
+ "sha256": "f5464cd93057584fae2f488aa1bf9b600e90ffde5666c5637d9c5f3547807eee",
+ "neu": "Zweite Feuerwache, Geldsystem, Stadtwerke, Verkehrsregeln und Blitzer, Einsätze auf der Autobahn, größere Hauptwache mit Rüstwagen, dein Haus am anderen Ende der Stadt."
 }
