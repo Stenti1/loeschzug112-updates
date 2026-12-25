@@ -1,9 +1,9 @@
 {
- "bau": 6,
- "name": "Fassung 6",
+ "bau": 7,
+ "name": "Fassung 7",
  "engine": "4.5.1",
- "datei": "spiel-6.pck",
- "bytes": 13846540,
- "sha256": "3beb9e2e37afb999ca57e57ddc32a481458c8517514855767be0f3110869707f",
- "neu": "Leitstelle, ELW, Befehlsrad, Rufbereitschaft mit KdoW, längere Einsätze, Treppen, Geräteregale"
+ "datei": "spiel-7.pck",
+ "bytes": 14879652,
+ "sha256": "83c3f004ab3f56e856be2ba666631e4191559b7674089913b6ee2134b59df370",
+ "neu": "Autobahnring um die Stadt, begehbare Kirche, Schule, Fabrikgelände und Innenstadt, Passanten, Busse und Radfahrer. Kräfte warten auf deine Befehle, Befehlsrad für ganze Einheiten, Autos halten sich an Sperren. Ein Absturz ist behoben."
 }
