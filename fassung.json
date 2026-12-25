@@ -1,9 +1,9 @@
 {
- "bau": 5,
- "name": "Fassung 5",
+ "bau": 6,
+ "name": "Fassung 6",
  "engine": "4.5.1",
- "datei": "spiel-5.pck",
- "bytes": 13720828,
- "sha256": "a9ba8b8ade0337fb853d1ecca1c65e535451111c24e5b0d0a172b46e52109320",
- "neu": "Fassung 5 mit automatischer Aktualisierung"
+ "datei": "spiel-6.pck",
+ "bytes": 13846540,
+ "sha256": "3beb9e2e37afb999ca57e57ddc32a481458c8517514855767be0f3110869707f",
+ "neu": "Leitstelle, ELW, Befehlsrad, Rufbereitschaft mit KdoW, längere Einsätze, Treppen, Geräteregale"
 }
