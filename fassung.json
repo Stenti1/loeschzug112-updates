@@ -1,9 +1,9 @@
 {
- "bau": 15,
- "name": "Fassung 14",
+ "bau": 16,
+ "name": "Fassung 15",
  "engine": "4.5.1",
- "datei": "spiel-15.pck",
- "bytes": 15252984,
- "sha256": "cf475935ce47d7384415513d69dd743cc9161a28bd11af02311147ce853bd9ce",
- "neu": "Rangfolge der Aufgaben, Drehleiter und TLF löschen mit, Räumbereich frei aufziehen, automatische Einsatzleitung, Fahrzeugführer im Halbkreis am ELW, Baustellenschranke und vieles mehr."
+ "datei": "spiel-16.pck",
+ "bytes": 15740120,
+ "sha256": "0ac8bf06099128d076904d6c4fca4df32ad6f49008b0be51e0b6a5a86a8bd4e5",
+ "neu": "Zehn neue Einsätze, Standstreifen und Umleitung, mehr Leben an der Einsatzstelle, schönere Welt und Räume, Einsatz in der Einsatzleitung wählen, Drehleiter löscht mit Monitor, RTW parkt am Eingang."
 }
