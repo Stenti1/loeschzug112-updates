@@ -1,9 +1,9 @@
 {
- "bau": 14,
- "name": "Fassung 13.1",
+ "bau": 15,
+ "name": "Fassung 14",
  "engine": "4.5.1",
- "datei": "spiel-14.pck",
- "bytes": 15219296,
- "sha256": "f859a53924ad2d41bd7ddd0670d2dd0a46ea4cfa921c000f0e0fa50fcf3dae96",
- "neu": "Eigene Figur wieder sichtbar, Westenschriften passen, Zivilkleidung bleibt erhalten."
+ "datei": "spiel-15.pck",
+ "bytes": 15252984,
+ "sha256": "cf475935ce47d7384415513d69dd743cc9161a28bd11af02311147ce853bd9ce",
+ "neu": "Rangfolge der Aufgaben, Drehleiter und TLF löschen mit, Räumbereich frei aufziehen, automatische Einsatzleitung, Fahrzeugführer im Halbkreis am ELW, Baustellenschranke und vieles mehr."
 }
