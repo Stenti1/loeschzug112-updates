@@ -1,9 +1,9 @@
 {
- "bau": 12,
- "name": "Fassung 12",
+ "bau": 13,
+ "name": "Fassung 13",
  "engine": "4.5.1",
- "datei": "spiel-12.pck",
- "bytes": 15145552,
- "sha256": "48a1a9a881adb74e1909f4d4c53163458f67a0690c4b0739868504a7e3f976dd",
- "neu": "Läuft flüssiger, mehrere Fahrzeuge an einer Aufgabe, Dachmonitor, Polizei sichert ab, Verlegen im Einsatz"
+ "datei": "spiel-13.pck",
+ "bytes": 15217744,
+ "sha256": "32d3404271cffa0b8eebeaae038823671084fac6aab4cc5329a268a60c1caccf",
+ "neu": "Vier Großschadenslagen, THW, Stab, Baustellen der Stadtwerke, eigener Fahrer für den KdoW, weniger Last für den Prozessor."
 }
