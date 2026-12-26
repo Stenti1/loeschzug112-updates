@@ -1,9 +1,9 @@
 {
- "bau": 16,
- "name": "Fassung 15",
+ "bau": 17,
+ "name": "Fassung 16",
  "engine": "4.5.1",
- "datei": "spiel-16.pck",
- "bytes": 15740120,
- "sha256": "0ac8bf06099128d076904d6c4fca4df32ad6f49008b0be51e0b6a5a86a8bd4e5",
- "neu": "Zehn neue Einsätze, Standstreifen und Umleitung, mehr Leben an der Einsatzstelle, schönere Welt und Räume, Einsatz in der Einsatzleitung wählen, Drehleiter löscht mit Monitor, RTW parkt am Eingang."
+ "datei": "spiel-17.pck",
+ "bytes": 15747796,
+ "sha256": "e80bb23ce64d90dc55914b994365679716867020a6065744c2414f2ab9449a09",
+ "neu": "Wasser prallt an Wänden ab, Leute sitzen in den Autos, Fußgängerampeln an den Ampelkreuzungen, Autos machen blockierten Einsatzfahrzeugen Platz."
 }
