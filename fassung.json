@@ -1,9 +1,9 @@
 {
- "bau": 13,
- "name": "Fassung 13",
+ "bau": 14,
+ "name": "Fassung 13.1",
  "engine": "4.5.1",
- "datei": "spiel-13.pck",
- "bytes": 15217744,
- "sha256": "32d3404271cffa0b8eebeaae038823671084fac6aab4cc5329a268a60c1caccf",
- "neu": "Vier Großschadenslagen, THW, Stab, Baustellen der Stadtwerke, eigener Fahrer für den KdoW, weniger Last für den Prozessor."
+ "datei": "spiel-14.pck",
+ "bytes": 15219296,
+ "sha256": "f859a53924ad2d41bd7ddd0670d2dd0a46ea4cfa921c000f0e0fa50fcf3dae96",
+ "neu": "Eigene Figur wieder sichtbar, Westenschriften passen, Zivilkleidung bleibt erhalten."
 }
