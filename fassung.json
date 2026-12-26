@@ -1,9 +1,9 @@
 {
- "bau": 10,
- "name": "Fassung 10",
+ "bau": 11,
+ "name": "Fassung 11",
  "engine": "4.5.1",
- "datei": "spiel-10.pck",
- "bytes": 15059040,
- "sha256": "f3d624045cc24433be744e539bd73d676c627be0966bd2d8d45779de33761136",
- "neu": "Leitstelle als Raum in Feuerwache 1 mit zwei Disponenten, Alarmmonitor in der Halle, schönere Fahrzeuge und Räume, deutlich weniger Rechenaufwand, kein Löschen mehr durch Wände."
+ "datei": "spiel-11.pck",
+ "bytes": 15124432,
+ "sha256": "865592ed7fe9a9b5cdc0181d46fac26d04ce539bd49120aea695c733c74dcb25",
+ "neu": "Autos und Leute mit Zuhause und Ziel, Rauch und Lüfter, Patienten auf Trage und Spineboard, ELW mit Funkplätzen, neue Funkgeräte, Zusammenarbeit in Trupps."
 }
