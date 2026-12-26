@@ -1,9 +1,9 @@
 {
- "bau": 11,
- "name": "Fassung 11",
+ "bau": 12,
+ "name": "Fassung 12",
  "engine": "4.5.1",
- "datei": "spiel-11.pck",
- "bytes": 15124432,
- "sha256": "865592ed7fe9a9b5cdc0181d46fac26d04ce539bd49120aea695c733c74dcb25",
- "neu": "Autos und Leute mit Zuhause und Ziel, Rauch und Lüfter, Patienten auf Trage und Spineboard, ELW mit Funkplätzen, neue Funkgeräte, Zusammenarbeit in Trupps."
+ "datei": "spiel-12.pck",
+ "bytes": 15145552,
+ "sha256": "48a1a9a881adb74e1909f4d4c53163458f67a0690c4b0739868504a7e3f976dd",
+ "neu": "Läuft flüssiger, mehrere Fahrzeuge an einer Aufgabe, Dachmonitor, Polizei sichert ab, Verlegen im Einsatz"
 }
