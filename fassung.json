@@ -1,9 +1,9 @@
 {
- "bau": 22,
- "name": "Fassung 16.5",
+ "bau": 23,
+ "name": "Fassung 16.5.1",
  "engine": "4.5.1",
- "datei": "spiel-22.pck",
- "bytes": 15796076,
- "sha256": "442b0179f27c5bef4250893c54961837eb2a378cf67b85a5f6d761d1e81f87ec",
- "neu": "F9 misst die Ursache von Rucklern, Rettungsdienst wartet auf die Freigabe, Busse umfahren Sperrungen"
+ "datei": "spiel-23.pck",
+ "bytes": 15807672,
+ "sha256": "30cde0085a9324bd27720473f366054022773d0809b333c89f1deacadb9e3315",
+ "neu": "Aufgeräumt, Einsatzleitung ab Alarm, Verkehrsposten an Sperren, Sattelzug, Zielen, Autobahn"
 }
