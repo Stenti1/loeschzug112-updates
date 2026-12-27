@@ -1,9 +1,9 @@
 {
- "bau": 19,
- "name": "Fassung 16.2",
+ "bau": 20,
+ "name": "Fassung 16.3",
  "engine": "4.5.1",
- "datei": "spiel-19.pck",
- "bytes": 15757108,
- "sha256": "b3ee27721cb1b67ee849cfcc397362756ae177abafa3db61819d6ba3f805d21c",
- "neu": "Mausrad in der Einsatzleitung scrollt nur noch, die Karte zoomt darunter nicht mehr mit"
+ "datei": "spiel-20.pck",
+ "bytes": 15764180,
+ "sha256": "f2c16924a4ccdc476bb8c3c77bc08d75a20bac3ec71ca7b62fed20dac4759ed8",
+ "neu": "Verlegen nur mit Fahrer, zwei Angriffstrupps, verschlossene Türen, bessere Lüfter, weniger Gedränge"
 }
