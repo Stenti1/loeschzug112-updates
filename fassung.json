@@ -1,9 +1,9 @@
 {
- "bau": 21,
- "name": "Fassung 16.4",
+ "bau": 22,
+ "name": "Fassung 16.5",
  "engine": "4.5.1",
- "datei": "spiel-21.pck",
- "bytes": 15774224,
- "sha256": "5f266d36da3fd48075631e8b203c7fa747f1f80d89fd325807d6fa6a81db0cdf",
- "neu": "Baustellen, Verkehrskontrollen, zwei neue Straßennamen"
+ "datei": "spiel-22.pck",
+ "bytes": 15796076,
+ "sha256": "442b0179f27c5bef4250893c54961837eb2a378cf67b85a5f6d761d1e81f87ec",
+ "neu": "F9 misst die Ursache von Rucklern, Rettungsdienst wartet auf die Freigabe, Busse umfahren Sperrungen"
 }
