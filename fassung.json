@@ -1,9 +1,9 @@
 {
- "bau": 18,
- "name": "Fassung 16.1",
+ "bau": 19,
+ "name": "Fassung 16.2",
  "engine": "4.5.1",
- "datei": "spiel-18.pck",
- "bytes": 15756820,
- "sha256": "0488e5b4e3b564ecbd1d98cac9ea39872803f77e75c098dbe5924da73d94fef0",
- "neu": "Bessere Kurvenfahrt, Befehlsrad im Fahrzeug, ganze Löschzüge nachalarmieren, Patienten aufs Sofa oder in den RTW, Ausleuchten, Baustellenschranke einstellbar, viele Fehler behoben"
+ "datei": "spiel-19.pck",
+ "bytes": 15757108,
+ "sha256": "b3ee27721cb1b67ee849cfcc397362756ae177abafa3db61819d6ba3f805d21c",
+ "neu": "Mausrad in der Einsatzleitung scrollt nur noch, die Karte zoomt darunter nicht mehr mit"
 }
