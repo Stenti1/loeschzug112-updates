@@ -1,9 +1,9 @@
 {
- "bau": 24,
- "name": "Fassung 16.5.2",
+ "bau": 25,
+ "name": "Fassung 16.5.3",
  "engine": "4.5.1",
- "datei": "spiel-24.pck",
- "bytes": 15807496,
- "sha256": "058fba50ea32f2abff37fe0aa0955a07aeeaafe7fd1aeb4880b2d395bee05090",
- "neu": "Hauptmenü aufgeräumt"
+ "datei": "spiel-25.pck",
+ "bytes": 15807912,
+ "sha256": "681db120e3cf6e8f5786dd2b57e8c32f0d35a6f7fccf70e73e235ef7f47f96da",
+ "neu": "Bedienung aufgeräumt, Räumbereich als Viereck"
 }
