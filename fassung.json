@@ -1,9 +1,9 @@
 {
- "bau": 26,
- "name": "Fassung 16.5.4",
+ "bau": 27,
+ "name": "Fassung 16.6",
  "engine": "4.5.1",
- "datei": "spiel-26.pck",
- "bytes": 15808248,
- "sha256": "60f001fa03161873fdcc987d48fb562a3668346fec761a7808f5af0cb311d0ad",
- "neu": "LED-Anzeige im KdoW bedienbar"
+ "datei": "spiel-27.pck",
+ "bytes": 15817208,
+ "sha256": "7ef4fd2a201c69ef6c69c5d75fc8d9414f83701bd55becbb9fbd8a0f73a3cf41",
+ "neu": "Blaulicht: Verkehr und Fußgänger machen Platz. Zugeparkte Fahrzeuge setzen zurück. ELW 2 größer mit Stabsfunktionen."
 }
