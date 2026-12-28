@@ -1,9 +1,9 @@
 {
- "bau": 25,
- "name": "Fassung 16.5.3",
+ "bau": 26,
+ "name": "Fassung 16.5.4",
  "engine": "4.5.1",
- "datei": "spiel-25.pck",
- "bytes": 15807912,
- "sha256": "681db120e3cf6e8f5786dd2b57e8c32f0d35a6f7fccf70e73e235ef7f47f96da",
- "neu": "Bedienung aufgeräumt, Räumbereich als Viereck"
+ "datei": "spiel-26.pck",
+ "bytes": 15808248,
+ "sha256": "60f001fa03161873fdcc987d48fb562a3668346fec761a7808f5af0cb311d0ad",
+ "neu": "LED-Anzeige im KdoW bedienbar"
 }
