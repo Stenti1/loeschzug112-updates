@@ -1,9 +1,9 @@
 {
- "bau": 27,
- "name": "Fassung 16.6",
+ "bau": 28,
+ "name": "Fassung 16.6.1",
  "engine": "4.5.1",
- "datei": "spiel-27.pck",
- "bytes": 15817208,
- "sha256": "7ef4fd2a201c69ef6c69c5d75fc8d9414f83701bd55becbb9fbd8a0f73a3cf41",
- "neu": "Blaulicht: Verkehr und Fußgänger machen Platz. Zugeparkte Fahrzeuge setzen zurück. ELW 2 größer mit Stabsfunktionen."
+ "datei": "spiel-28.pck",
+ "bytes": 15821480,
+ "sha256": "20118463a67e9b230767ec1458ded7d68a402b951510acd861aff0e617c3d259",
+ "neu": "Fußgänger bleiben bei Martinshorn von der Straße. Baustellen mit Umleitung. Standstreifen. Aufgabe beenden."
 }
