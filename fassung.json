@@ -1,9 +1,9 @@
 {
- "bau": 29,
- "name": "Fassung 16.6.2",
+ "bau": 30,
+ "name": "Fassung 16.6.3",
  "engine": "4.5.1",
- "datei": "spiel-29.pck",
- "bytes": 15830008,
- "sha256": "7d77284f828a64e72ee0296745d51ae85913a7f0d9421c10cf5fd5920e50ca18",
- "neu": "Ordentlich parken, auch halb auf dem Gehweg. Führungskräfte delegieren. Vom Einsatz abmelden."
+ "datei": "spiel-30.pck",
+ "bytes": 15833720,
+ "sha256": "fe9b4315e5e11ea102bf06bf3c85cc156313195034c1bb3eb163f673ed40dcb5",
+ "neu": "RTW auf dem Gehweg, geordnete Aufstellung am Patienten, gelbe Patienten in den RTW, Verkehrsposten auf der Autobahn faedelt die Spuren ein"
 }
