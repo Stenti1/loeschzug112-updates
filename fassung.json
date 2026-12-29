@@ -1,9 +1,9 @@
 {
- "bau": 28,
- "name": "Fassung 16.6.1",
+ "bau": 29,
+ "name": "Fassung 16.6.2",
  "engine": "4.5.1",
- "datei": "spiel-28.pck",
- "bytes": 15821480,
- "sha256": "20118463a67e9b230767ec1458ded7d68a402b951510acd861aff0e617c3d259",
- "neu": "Fußgänger bleiben bei Martinshorn von der Straße. Baustellen mit Umleitung. Standstreifen. Aufgabe beenden."
+ "datei": "spiel-29.pck",
+ "bytes": 15830008,
+ "sha256": "7d77284f828a64e72ee0296745d51ae85913a7f0d9421c10cf5fd5920e50ca18",
+ "neu": "Ordentlich parken, auch halb auf dem Gehweg. Führungskräfte delegieren. Vom Einsatz abmelden."
 }
