@@ -1,9 +1,9 @@
 {
- "bau": 30,
- "name": "Fassung 16.6.3",
+ "bau": 31,
+ "name": "Fassung 16.6.4",
  "engine": "4.5.1",
- "datei": "spiel-30.pck",
- "bytes": 15833720,
- "sha256": "fe9b4315e5e11ea102bf06bf3c85cc156313195034c1bb3eb163f673ed40dcb5",
- "neu": "RTW auf dem Gehweg, geordnete Aufstellung am Patienten, gelbe Patienten in den RTW, Verkehrsposten auf der Autobahn faedelt die Spuren ein"
+ "datei": "spiel-31.pck",
+ "bytes": 15841580,
+ "sha256": "197df7ae0171dd541c2659d33a0607e15e5d0f3544642b1d807dd50660424118",
+ "neu": "Keine Ausrüstung springt mehr ins Fahrzeug, nichts liegt ineinander, Fahrzeuge fahren nicht durch Wracks, rote Ampeln werden umfahren, niemand wird zwischen Sperren eingeschlossen."
 }
