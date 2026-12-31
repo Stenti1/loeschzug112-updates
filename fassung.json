@@ -1,9 +1,9 @@
 {
- "bau": 31,
- "name": "Fassung 16.6.4",
+ "bau": 32,
+ "name": "Fassung 16.6.5",
  "engine": "4.5.1",
- "datei": "spiel-31.pck",
- "bytes": 15841580,
- "sha256": "197df7ae0171dd541c2659d33a0607e15e5d0f3544642b1d807dd50660424118",
- "neu": "Keine Ausrüstung springt mehr ins Fahrzeug, nichts liegt ineinander, Fahrzeuge fahren nicht durch Wracks, rote Ampeln werden umfahren, niemand wird zwischen Sperren eingeschlossen."
+ "datei": "spiel-32.pck",
+ "bytes": 31725072,
+ "sha256": "94f52de49e473bd4f5128997866434fa0cf0b12770b7c7885abff824e4d55431",
+ "neu": "Neuer Knopf im Hauptmenü: Neue Karte ansehen (zu Fuß oder mit dem KdoW). Das normale Spiel bleibt unverändert."
 }
