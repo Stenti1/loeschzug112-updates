@@ -1,9 +1,9 @@
 {
- "bau": 35,
- "name": "Fassung 16.6.8",
+ "bau": 36,
+ "name": "Fassung 16.6.9",
  "engine": "4.5.1",
- "datei": "spiel-35.pck",
- "bytes": 32148492,
- "sha256": "f15f40adb4224f9f946d04a6d38aa1bcaa9b0f94cf0aec4419ca8efb47459cdc",
- "neu": "Fassung 16.6.8: neue Karte (Vorschau 4) mit echten Bonner Straßen und Häusern"
+ "datei": "spiel-36.pck",
+ "bytes": 32472284,
+ "sha256": "6cacff7b707390017478f8d83cd2568ca3222535d448c74eea24a86c2759a0c6",
+ "neu": "Fassung 16.6.9: neue Karte (Vorschau 5) mit Sehenswürdigkeiten, Einrichtungen, echten Ampeln und Verkehr"
 }
