@@ -1,9 +1,9 @@
 {
- "bau": 34,
- "name": "Fassung 16.6.7",
+ "bau": 35,
+ "name": "Fassung 16.6.8",
  "engine": "4.5.1",
- "datei": "spiel-34.pck",
- "bytes": 31753104,
- "sha256": "ac40257a77c952f9e34786db9e39d40b59f622486b3f32c6da83c964adf921c7",
- "neu": "Fassung 16.6.7: neue Karte braucht weniger Grafikspeicher, keine Häuser auf den Brücken"
+ "datei": "spiel-35.pck",
+ "bytes": 32148492,
+ "sha256": "f15f40adb4224f9f946d04a6d38aa1bcaa9b0f94cf0aec4419ca8efb47459cdc",
+ "neu": "Fassung 16.6.8: neue Karte (Vorschau 4) mit echten Bonner Straßen und Häusern"
 }
