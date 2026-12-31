@@ -1,9 +1,9 @@
 {
- "bau": 36,
- "name": "Fassung 16.6.9",
+ "bau": 37,
+ "name": "Fassung 16.6.10",
  "engine": "4.5.1",
- "datei": "spiel-36.pck",
- "bytes": 32472284,
- "sha256": "6cacff7b707390017478f8d83cd2568ca3222535d448c74eea24a86c2759a0c6",
- "neu": "Fassung 16.6.9: neue Karte (Vorschau 5) mit Sehenswürdigkeiten, Einrichtungen, echten Ampeln und Verkehr"
+ "datei": "spiel-37.pck",
+ "bytes": 35862172,
+ "sha256": "00ef203ad73d9a99179620f7215c5f3c594402557876162df77fc51fc6075048",
+ "neu": "Ganz Bonn 1:1 zum Besichtigen"
 }
