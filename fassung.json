@@ -1,9 +1,9 @@
 {
- "bau": 37,
- "name": "Fassung 16.6.10",
+ "bau": 38,
+ "name": "Fassung 16.6.11",
  "engine": "4.5.1",
- "datei": "spiel-37.pck",
- "bytes": 35862172,
- "sha256": "00ef203ad73d9a99179620f7215c5f3c594402557876162df77fc51fc6075048",
- "neu": "Ganz Bonn 1:1 zum Besichtigen"
+ "datei": "spiel-38.pck",
+ "bytes": 35972172,
+ "sha256": "1d1346e4be8a576743de02dffd3d432c5c317e29735910b814d41b2429e58ccb",
+ "neu": "Neue Karte: Hänge, Brücken und überlappende Flächen verbessert"
 }
