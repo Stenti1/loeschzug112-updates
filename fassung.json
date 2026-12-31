@@ -1,9 +1,9 @@
 {
- "bau": 33,
- "name": "Fassung 16.6.6",
+ "bau": 34,
+ "name": "Fassung 16.6.7",
  "engine": "4.5.1",
- "datei": "spiel-33.pck",
- "bytes": 31751920,
- "sha256": "b0e96b347d39455bc4edf761438e76f7966e23a0a1afff1e7c368b5fa1be386a",
- "neu": "Neue Karte: viel mehr Häuser und Straßen, Ampeln, saubere Kreuzungen."
+ "datei": "spiel-34.pck",
+ "bytes": 31753104,
+ "sha256": "ac40257a77c952f9e34786db9e39d40b59f622486b3f32c6da83c964adf921c7",
+ "neu": "Fassung 16.6.7: neue Karte braucht weniger Grafikspeicher, keine Häuser auf den Brücken"
 }
