@@ -1,9 +1,9 @@
 {
- "bau": 38,
- "name": "Fassung 16.6.11",
+ "bau": 39,
+ "name": "Fassung 16.6.12",
  "engine": "4.5.1",
- "datei": "spiel-38.pck",
- "bytes": 35972172,
- "sha256": "1d1346e4be8a576743de02dffd3d432c5c317e29735910b814d41b2429e58ccb",
- "neu": "Neue Karte: Hänge, Brücken und überlappende Flächen verbessert"
+ "datei": "spiel-39.pck",
+ "bytes": 45200412,
+ "sha256": "8c7ea8a554b1859ad779c8f2ab7ee2539474300588160fcd56821f9e4e7029d6",
+ "neu": "Neue Karte: kein Flackern, Hänge, Brückenauffahrten, Promenade, Bahnübergänge"
 }
