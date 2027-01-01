@@ -1,9 +1,9 @@
 {
- "bau": 40,
- "name": "Fassung 16.6.13",
+ "bau": 41,
+ "name": "Fassung 16.6.14",
  "engine": "4.5.1",
- "datei": "spiel-40.pck",
- "bytes": 45956068,
- "sha256": "47eae95d88b6e1cf90a24e99905c281b3fdf65e95cf66d625d7aae35a9b1ad5d",
- "neu": "Neue Karte: Tore, Schiffe, Parkplätze, Bahnhof, Münster, Markt, Geschäfte"
+ "datei": "spiel-41.pck",
+ "bytes": 45942020,
+ "sha256": "fcc4c2711f351ea4bfc2b7973197cae18bbee8e0d42dbd587f3aaca86fbe6728",
+ "neu": "Neue Karte: Tunnel, Brücken, Böschungen, Denkmal, Schilder"
 }
