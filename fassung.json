@@ -1,9 +1,9 @@
 {
- "bau": 46,
- "name": "Fassung 16.6.19",
+ "bau": 47,
+ "name": "Fassung 16.6.20",
  "engine": "4.5.1",
- "datei": "spiel-46.pck",
- "bytes": 49468348,
- "sha256": "898201fdb961837cb3a4d991ce26de574fc8530d64d42575ef0d9fba2467ca04",
- "neu": "Kennedybrücke von Hand gebaut, Dächer richtig beleuchtet"
+ "datei": "spiel-47.pck",
+ "bytes": 49486080,
+ "sha256": "d7ad4bb392b6a40c2a87778a9741bf9d2efc1becae41c5f75c99e6623624a657",
+ "neu": "Kennedybrücke durchgehend, neue Wohnhäuser"
 }
