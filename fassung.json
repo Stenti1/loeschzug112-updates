@@ -1,9 +1,9 @@
 {
- "bau": 39,
- "name": "Fassung 16.6.12",
+ "bau": 40,
+ "name": "Fassung 16.6.13",
  "engine": "4.5.1",
- "datei": "spiel-39.pck",
- "bytes": 45200412,
- "sha256": "8c7ea8a554b1859ad779c8f2ab7ee2539474300588160fcd56821f9e4e7029d6",
- "neu": "Neue Karte: kein Flackern, Hänge, Brückenauffahrten, Promenade, Bahnübergänge"
+ "datei": "spiel-40.pck",
+ "bytes": 45956068,
+ "sha256": "47eae95d88b6e1cf90a24e99905c281b3fdf65e95cf66d625d7aae35a9b1ad5d",
+ "neu": "Neue Karte: Tore, Schiffe, Parkplätze, Bahnhof, Münster, Markt, Geschäfte"
 }
