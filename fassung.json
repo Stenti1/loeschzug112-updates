@@ -1,9 +1,9 @@
 {
- "bau": 47,
- "name": "Fassung 16.6.20",
+ "bau": 48,
+ "name": "Fassung 16.6.21",
  "engine": "4.5.1",
- "datei": "spiel-47.pck",
- "bytes": 49486080,
- "sha256": "d7ad4bb392b6a40c2a87778a9741bf9d2efc1becae41c5f75c99e6623624a657",
- "neu": "Kennedybrücke durchgehend, neue Wohnhäuser"
+ "datei": "spiel-48.pck",
+ "bytes": 49477568,
+ "sha256": "6265bd47124743d18a5d9c0a040e642c4d9271704246fad87e69197a9835b269",
+ "neu": "Stadthaus mit Türmen, Ennertbad als Freibad"
 }
