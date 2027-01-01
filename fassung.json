@@ -1,9 +1,9 @@
 {
- "bau": 48,
- "name": "Fassung 16.6.21",
+ "bau": 49,
+ "name": "Fassung 16.6.22",
  "engine": "4.5.1",
- "datei": "spiel-48.pck",
- "bytes": 49477568,
- "sha256": "6265bd47124743d18a5d9c0a040e642c4d9271704246fad87e69197a9835b269",
- "neu": "Stadthaus mit Türmen, Ennertbad als Freibad"
+ "datei": "spiel-49.pck",
+ "bytes": 49557696,
+ "sha256": "5f7d2fdd00e9c77eee5a591884d173aed64e36a24c1ab519c9a5204233d3319a",
+ "neu": "Suttnerplatz und Ennertbad neu, schneller fliegen"
 }
