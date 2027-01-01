@@ -1,9 +1,9 @@
 {
- "bau": 49,
- "name": "Fassung 16.6.22",
+ "bau": 50,
+ "name": "Fassung 16.7.0",
  "engine": "4.5.1",
- "datei": "spiel-49.pck",
- "bytes": 49557696,
- "sha256": "5f7d2fdd00e9c77eee5a591884d173aed64e36a24c1ab519c9a5204233d3319a",
- "neu": "Suttnerplatz und Ennertbad neu, schneller fliegen"
+ "datei": "spiel-50.pck",
+ "bytes": 82980920,
+ "sha256": "92a84928cc3fa1b8df2133e4e1d7e818fd9ca2fd5ea720ab2e350e6e9d8a7299",
+ "neu": "Fassung 16.7.0: neue Stadt Stromfeld"
 }
