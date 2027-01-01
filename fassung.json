@@ -1,9 +1,9 @@
 {
- "bau": 41,
- "name": "Fassung 16.6.14",
+ "bau": 42,
+ "name": "Fassung 16.6.15",
  "engine": "4.5.1",
- "datei": "spiel-41.pck",
- "bytes": 45942020,
- "sha256": "fcc4c2711f351ea4bfc2b7973197cae18bbee8e0d42dbd587f3aaca86fbe6728",
- "neu": "Neue Karte: Tunnel, Brücken, Böschungen, Denkmal, Schilder"
+ "datei": "spiel-42.pck",
+ "bytes": 45399556,
+ "sha256": "1857fbeed502db0342e2393e1909bfe9fbc4e11fb5b1a67e5437a9e2f8163c20",
+ "neu": "Neue Karte: Hausstile und Gärten"
 }
