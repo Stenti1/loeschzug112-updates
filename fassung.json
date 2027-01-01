@@ -1,9 +1,9 @@
 {
- "bau": 42,
- "name": "Fassung 16.6.15",
+ "bau": 43,
+ "name": "Fassung 16.6.16",
  "engine": "4.5.1",
- "datei": "spiel-42.pck",
- "bytes": 45399556,
- "sha256": "1857fbeed502db0342e2393e1909bfe9fbc4e11fb5b1a67e5437a9e2f8163c20",
- "neu": "Neue Karte: Hausstile und Gärten"
+ "datei": "spiel-43.pck",
+ "bytes": 45419824,
+ "sha256": "3853df509753243ff23c9505f39bfa0ca9ee7ceaafaeba6064ab43a732fafb56",
+ "neu": "Neue Karte: Häuser betreten"
 }
