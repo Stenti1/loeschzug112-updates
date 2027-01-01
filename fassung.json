@@ -1,9 +1,9 @@
 {
- "bau": 43,
- "name": "Fassung 16.6.16",
+ "bau": 44,
+ "name": "Fassung 16.6.17",
  "engine": "4.5.1",
- "datei": "spiel-43.pck",
- "bytes": 45419824,
- "sha256": "3853df509753243ff23c9505f39bfa0ca9ee7ceaafaeba6064ab43a732fafb56",
- "neu": "Neue Karte: Häuser betreten"
+ "datei": "spiel-44.pck",
+ "bytes": 45421952,
+ "sha256": "2e6382f801c8b0de5d89fc17c3608833f470ba5dd688c208c8bf39e73e9a8301",
+ "neu": "Neue Karte: Münster und Beethoven"
 }
