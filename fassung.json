@@ -1,9 +1,9 @@
 {
- "bau": 44,
- "name": "Fassung 16.6.17",
+ "bau": 45,
+ "name": "Fassung 16.6.18",
  "engine": "4.5.1",
- "datei": "spiel-44.pck",
- "bytes": 45421952,
- "sha256": "2e6382f801c8b0de5d89fc17c3608833f470ba5dd688c208c8bf39e73e9a8301",
- "neu": "Neue Karte: Münster und Beethoven"
+ "datei": "spiel-45.pck",
+ "bytes": 49465616,
+ "sha256": "b30a37eae64aaff08d2728d649fe4fcbd62fdbe0d37d61147aadeacad973230e",
+ "neu": "Neue Karte: Straßen, Koblenzer Tor, Brücken, Autobahn, Friedhöfe und Garagen überarbeitet"
 }
