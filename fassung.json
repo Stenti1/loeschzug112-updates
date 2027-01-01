@@ -1,9 +1,9 @@
 {
- "bau": 45,
- "name": "Fassung 16.6.18",
+ "bau": 46,
+ "name": "Fassung 16.6.19",
  "engine": "4.5.1",
- "datei": "spiel-45.pck",
- "bytes": 49465616,
- "sha256": "b30a37eae64aaff08d2728d649fe4fcbd62fdbe0d37d61147aadeacad973230e",
- "neu": "Neue Karte: Straßen, Koblenzer Tor, Brücken, Autobahn, Friedhöfe und Garagen überarbeitet"
+ "datei": "spiel-46.pck",
+ "bytes": 49468348,
+ "sha256": "898201fdb961837cb3a4d991ce26de574fc8530d64d42575ef0d9fba2467ca04",
+ "neu": "Kennedybrücke von Hand gebaut, Dächer richtig beleuchtet"
 }
