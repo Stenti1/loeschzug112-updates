@@ -1,9 +1,9 @@
 {
- "bau": 50,
- "name": "Fassung 16.7.0",
+ "bau": 51,
+ "name": "Fassung 17.0",
  "engine": "4.5.1",
- "datei": "spiel-50.pck",
- "bytes": 82980920,
- "sha256": "92a84928cc3fa1b8df2133e4e1d7e818fd9ca2fd5ea720ab2e350e6e9d8a7299",
- "neu": "Fassung 16.7.0: neue Stadt Stromfeld"
+ "datei": "spiel-51.pck",
+ "bytes": 74589388,
+ "sha256": "06592c713d6e94dea03a4129118783b3524ae09f8d6db3c8ae02f3b3cd7f1743",
+ "neu": "Das Spiel läuft jetzt auf der neuen Stadt Stromfeld: Wachen mit eigenen Grundstücken, Einsätze in der ganzen Stadt, Verkehr und Menschen. Autobahn-Einsätze fehlen dort noch."
 }
